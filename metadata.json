@@ -1,0 +1,8 @@
+{
+  "name": "Laugh Tracker & Billing",
+  "description": "A real-time AI-powered application that detects laughs via camera and microphone, tracking counts and calculating costs in real-time.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
